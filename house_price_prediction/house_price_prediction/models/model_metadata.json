@@ -1,0 +1,40 @@
+{
+  "best_model_name": "Linear Regression",
+  "metrics": {
+    "Model": "Linear Regression",
+    "RMSE": 18918.19306090412,
+    "MAE": 14689.916810005807,
+    "R2": 0.9134059155507932,
+    "TrainTime_sec": 0.005
+  },
+  "all_results": [
+    {
+      "Model": "Linear Regression",
+      "RMSE": 18918.19306090412,
+      "MAE": 14689.916810005807,
+      "R2": 0.9134059155507932,
+      "TrainTime_sec": 0.005
+    },
+    {
+      "Model": "Gradient Boosting",
+      "RMSE": 22887.575170503314,
+      "MAE": 17550.780564077282,
+      "R2": 0.8732556857780923,
+      "TrainTime_sec": 1.514
+    },
+    {
+      "Model": "Random Forest",
+      "RMSE": 31806.176012203865,
+      "MAE": 24631.03713780911,
+      "R2": 0.7552335807729987,
+      "TrainTime_sec": 3.137
+    },
+    {
+      "Model": "Decision Tree",
+      "RMSE": 45862.271802525815,
+      "MAE": 35665.56401678178,
+      "R2": 0.4910910998016992,
+      "TrainTime_sec": 0.012
+    }
+  ]
+}
